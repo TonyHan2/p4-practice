@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <style>
+            .full {
+                display: flex;
+                justify-content: space-around;
+                flex-wrap: wrap;
+                background-color:rgb(208, 230, 255);
+            }
+
+            .force_flex_break {
+                flex-basis: 100%
+            }
+
+            .heading {
+                margin-right: auto;
+                padding: 2%
+            }
+
+            .images {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                
+                background-color:rgb(237, 243, 255);
+                padding: 2%;
+                flex-basis: 30%
+            }
+            .images img {
+                display: block;
+                width: 80%;
+                height: auto;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 3%;
+                padding-bottom: 0px;
+            }
+            .image_captions {
+                text-align: center
+            }
+
+            .text {
+                display: flex;
+                justify-content: flex-start;
+                align-items: flex-start;
+                flex-wrap: nowrap;
+
+                font-size: 30px;
+
+                background-color:rgb(237, 243, 255);
+                padding: 0.5%;
+                flex-basis: 60%
+            }
+            .links {
+                font-size: 30px;
+                line-height: 135%;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class="links">
+        <a href="index.html">Index<br></a>
+        <a href="Description.html">Description<br></a>
+        <a href="BestPractices.html">Best Practices<br></a>
+        <a href="History.html">History<br></a>
+        </div>
+        <hr>
+
+        <div class=full>
+            <div class=heading>
+                <h1>CNC Machining</h1>
+                <h2>Best Practices</h2>
+            </div>
+
+            <div class=force_flex_break></div>
+
+            <div class=text>
+                <p>
+                    Best Practices are made up of material selection, tool selection, cost, and tolerance. 
+                    However most of your CNC machining process will be decided by the design you are trying 
+                    to make, so design with manufacturing is the best way to guarantee best practices.
+                    <br>
+                    <br>
+                    Depending on the material and toolpath, coolant may also be neccesary to counteract thermal 
+                    expansion of the stock or tool material. There are also many hazards to be aware of when CNC machining, 
+                    such as flying debris, clothing entaglement, and fire hazards from built up material chips.
+                </p>
+            </div>
+
+            <div class=images>
+                <div>
+                    <img src="images\Materials.png">
+                    <br>
+                    <p class=image_captions>A variety of materials that are able to be CNC Machined.</p>
+                </div>
+
+                <div>
+                    <img src="images\Chips.png">
+                    <br>
+                    <p class=image_captions>A Line of chips exiting a CNC Lathe</p>
+                </div>
+
+                <div>
+                    <img src="images\Chips2.png">
+                    <br>
+                    <p class=image_captions>A pile of aluminium chips behind a mill.</p>
+                </div>
+            </div>
+            
+        </div>
+        
+    </body>
+
+</html>

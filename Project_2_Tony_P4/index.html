@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <style>
+            .full {
+                display: flex;
+                justify-content: space-around;
+                flex-wrap: wrap;
+                background-color:rgb(208, 230, 255);
+            }
+
+            .force_flex_break {
+                flex-basis: 100%
+            }
+
+            .heading {
+                margin-right: auto;
+                padding: 2%
+            }
+
+            .images {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                
+                background-color:rgb(237, 243, 255);
+                padding: 2%;
+                flex-basis: 30%
+            }
+            .images img {
+                display: block;
+                width: 80%;
+                height: auto;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 3%;
+                padding-bottom: 0px;
+            }
+            .image_captions {
+                text-align: center
+            }
+
+            .text {
+                display: flex;
+                justify-content: flex-start;
+                align-items: flex-start;
+                flex-wrap: nowrap;
+
+                font-size: 30px;
+
+                background-color:rgb(237, 243, 255);
+                padding: 0.5%;
+                flex-basis: 60%
+            }
+
+            .links {
+                font-size: 30px;
+                line-height: 135%;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class="links">
+        <a href="index.html">Index<br></a>
+        <a href="Description.html">Description<br></a>
+        <a href="BestPractices.html">Best Practices<br></a>
+        <a href="History.html">History<br></a>
+        </div>
+        <hr>
+
+        <div class=full>
+            <div class=heading>
+                <h1>CNC Machining</h1>
+                <h2>Index</h2>
+            </div>
+
+            <div class=force_flex_break></div>
+
+            <div class=text>
+                <p>
+                    This webpage describes CNC machines. Click the links above to access a variety of topics.
+                </p>
+            </div>
+
+            <div class=images>
+
+            </div>
+
+        </div>
+        
+    </body>
+
+</html>

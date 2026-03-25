@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <style>
+            .full {
+                display: flex;
+                justify-content: space-around;
+                flex-wrap: wrap;
+                background-color:rgb(208, 230, 255);
+            }
+
+            .force_flex_break {
+                flex-basis: 100%
+            }
+
+            .heading {
+                margin-right: auto;
+                padding: 2%
+            }
+
+            .images {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                
+                background-color:rgb(237, 243, 255);
+                padding: 2%;
+                flex-basis: 30%
+            }
+            .images img {
+                display: block;
+                width: 80%;
+                height: auto;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 3%;
+                padding-bottom: 0px;
+            }
+            .image_captions {
+                text-align: center
+            }
+
+            .text {
+                display: flex;
+                justify-content: flex-start;
+                align-items: flex-start;
+                flex-wrap: nowrap;
+
+                font-size: 30px;
+
+                background-color:rgb(237, 243, 255);
+                padding: 0.5%;
+                flex-basis: 60%
+            }
+            .links {
+                font-size: 30px;
+                line-height: 135%;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class="links">
+        <a href="index.html">Index<br></a>
+        <a href="Description.html">Description<br></a>
+        <a href="BestPractices.html">Best Practices<br></a>
+        <a href="History.html">History<br></a>
+        </div>
+        <hr>
+
+        <div class=full>
+            <div class=heading>
+                <h1>CNC Machining</h1>
+                <h2>History</h2>
+            </div>
+
+            <div class=force_flex_break></div>
+
+            <div class=text>
+                <p>
+                    The first NC machines were built in the 1940s and 1950s, based on existing tools 
+                    that were modified with motors that moved the tool or part to follow points fed 
+                    into the system on punched tape. 
+                    <br>
+                    <br>
+                    As time went on, these early machines were rapidly augmented 
+                    with analog and digital computers, creating the modern CNC machine tools that have 
+                    revolutionized machining processes. In the 1960's, NC machines were 
+                    modified with computers to create full CNC machines. Along with the advent of G-Code, 
+                    John T. Parsons and Frank L. Stulen were able to create the first practical CNC Machine.
+                </p>
+            </div>
+
+            <div class=images>
+                <div>
+                    <img src="images\NC1.png">
+                    <br>
+                    <p class=image_captions>The First NC Machine</p>
+                </div>
+
+                <div>
+                    <img src="images\EarlyCNC.png">
+                    <br>
+                    <p class=image_captions>Early CNC Machine</p>
+                </div>
+
+                <div>
+                    <img src="images\CoolantSpray.png">
+                    <br>
+                    <p class=image_captions>CNC Coolant</p>
+                </div>
+            </div>
+            
+        </div>
+        
+    </body>
+
+</html>
